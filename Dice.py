@@ -15,3 +15,5 @@ class Die:
         1 and the number of sides
         """
         print(random.randint(1, self.sides))
+
+die = Die()
