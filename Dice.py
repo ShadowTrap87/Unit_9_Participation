@@ -17,3 +17,6 @@ class Die:
         print(random.randint(1, self.sides))
 
 die = Die()
+
+for _ in range(10):
+    
