@@ -1,7 +1,7 @@
 import random
 
 class Die:
-    def __init__(self, slides = 6):
+    def __init__(self, sides = 6):
         """Initialize a new Die instance.
 
         Args:
