@@ -19,4 +19,4 @@ class Die:
 die = Die()
 
 for _ in range(10):
-    
+    die.roll_die()
